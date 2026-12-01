@@ -5,3 +5,5 @@ reportlab
 python-dotenv
 whitenoise
 gunicorn
+dj-database-url
+psycopg[binary]
